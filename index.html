@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TYPING SPEED TEST</title>
+
+    <link rel="stylesheet" href="style.css">
+
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+</head>
+
+
+
+<body>
+
+    <div class="timer" id="time">
+        <i class="fa-regular fa-clock"></i>
+        <span>60</span>
+    </div>
+
+    <div class="container">
+        <div class="header">
+            <h1 class="title">Free Typing Test</h1>
+            <p class="subtitle">Test your typing speed and accuracy with this free online typing test.</p>
+        </div>
+
+        <!-- Stats Card -->
+        <div class="stats-grid">
+
+            <div class="stat-card">
+                <i class="fa-solid fa-gauge-high" style="font-size: 1.5rem;"></i>
+                <div class="stat-value" id="wpm">0</div>
+                <p class="stat-label">Words Per Minute</p>
+            </div>
+
+            <div class="stat-card">
+                <i class="fa-solid fa-bullseye" style="font-size: 1.5rem;"></i>
+                <div class="stat-value" id="accuracy">0%</div>
+                <p class="stat-label">Accuracy</p>
+            </div>
+
+            <div class="stat-card">
+                <i class="fa-solid fa-circle-exclamation" style="font-size: 1.5rem;"></i>
+                <div class="stat-value" id="errors">0</div>
+                <p class="stat-label">Errors</p>
+            </div>
+        </div>
+
+        <!-- Progress Bar -->
+        <div class="progress-container">
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+            <div class="progress-text" id="progressText">Ready To Start</div>
+        </div>
+
+        <!-- Text Container -->
+        <div class="text-container">
+            <div class="text-content" id="textContent"></div>
+        </div>
+
+        <div class="input-section">
+            <input type="text" class="typing-input" id="typingInput" placeholder="Start typing here..." 
+                autocomplete="off" spellcheck="false">
+        </div>
+
+        <!-- Control Buttons -->
+        <div class="controls">
+            <button class="btn" id="startBtn" style="background: black; color: white;">Start Test
+                <i class="fa-solid fa-play"></i>
+            </button>
+
+            <button class="btn" id="resetBtn" style="background: black; color: white;">Reset Test
+                <i class="fa-solid fa-rotate-right"></i>
+            </button>
+        </div>  
+
+    </div>
+
+    <!-- Result -->
+    <div class="results-modal" id="resultsModal">
+            <div class="result-content">
+                <h2 class="result-title">Test Results</h2>
+                <div class="results-stats">
+
+                    <div class="results-stat">
+                        <div class="results-stat-value" id="finalWPM">0</div>
+                        <p>WPM</p>
+                    </div>
+                    <div class="results-stat">
+                        <div class="results-stat-value" id="finalAccuracy">0%</div>
+                        <p>Accuracy</p>
+                    </div>
+                    <div class="results-stat">
+                        <div class="results-stat-value" id="finalErrors">0</div>
+                        <p>Errors</p>
+                    </div>
+                </div>
+
+                <button class="btn" onclick="closeResult()" id="tryAgainBtn" style="background: black; color: white;" >Try Again
+                    <i class="fa-solid fa-rotate-right"></i>
+                </button>
+            </div>
+        </div>
+
+
+</body>
+
+<script src="script.js"></script>
+
+</html>
